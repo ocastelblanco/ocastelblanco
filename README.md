@@ -5,6 +5,7 @@
 Bogotá, Colombia · [ocastelblanco.com](https://ocastelblanco.com) · [LinkedIn](https://www.linkedin.com/in/ocastelblanco/)
 
 ---
+🇪🇸 [Leer en español](README.es.md)
 
 ## About
 
